@@ -150,3 +150,15 @@ Anthony José Luque Layme
 Estudiante de Ingeniería Industrial
 Universidad Nacional Mayor de San Marcos
 ```
+
+### Preparación del dataset
+
+1. Descargar el dataset "Default of Credit Card Clients"
+   desde UCI Machine Learning Repository.
+2. Crear una carpeta llamada `data` en la raíz del proyecto.
+3. Guardar el archivo Excel como `DATA PROYECTO.xlsx`.
+4. Verificar que la hoja utilizada se llame `Data`.
+5. Ejecutar `py src/etl_banking.py`.
+
+Fuente:
+https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
