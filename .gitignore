@@ -1,0 +1,26 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Registros de ejecución
+logs/
+*.log
+
+# Archivos de configuración privada
+.env
+.env.*
+
+# Archivos temporales
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Archivos de Windows
+desktop.ini
+
+# Datos originales
+data/*.xlsx
